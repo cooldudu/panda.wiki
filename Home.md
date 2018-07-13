@@ -3,6 +3,6 @@ This framework is for web develop.
 Spring webflux with slick and acitve-slick,spring security use webflux security enable.
 Spring aop is in use.
 Scala and java all in framework.
-all in springboot.
+Start with spring boot.
 Runtime tools use undertow.
 
